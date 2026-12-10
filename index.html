@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="vi">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>OpenRec – Trình quay màn hình nhẹ cho Windows</title>
-<meta name="description" content="OpenRec: trình quay màn hình miễn phí cho Windows 10/11. Quay toàn màn hình, một vùng, một cửa sổ hoặc chỉ các ứng dụng được chọn; âm thanh hệ thống và micro; hiệu ứng chuột; chụp màn hình kiểu Snipping Tool.">
+<title>OpenRec – A lightweight screen recorder for Windows</title>
+<meta name="description" content="OpenRec: a free screen recorder for Windows 10/11. Record the full screen, a region, a window or only the apps you choose; system sound and microphone; mouse effects; Snipping Tool-style screenshots.">
 <link rel="icon" type="image/png" href="assets/icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -103,15 +103,15 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
 </style>
 </head>
 <body>
-<nav aria-label="Chính">
+<nav aria-label="Main">
   <div class="wrap">
     <a class="brand" href="#top"><img src="assets/icon.png" alt="">OpenRec</a>
     <div class="links">
-      <a href="#features">Tính năng</a>
-      <a href="#screens">Hình ảnh</a>
-      <a href="#download">Tải về</a>
-      <a href="#documents">Tài liệu</a>
-      <a href="#donate">Ủng hộ</a>
+      <a href="#features">Features</a>
+      <a href="#screens">Screenshots</a>
+      <a href="#download">Download</a>
+      <a href="#documents">Documents</a>
+      <a href="#donate">Support</a>
     </div>
   </div>
 </nav>
@@ -120,29 +120,29 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
   <div class="wrap">
     <div class="top">
       <div>
-        <h1>OpenRec<span>Quay màn hình Windows gọn nhẹ, quay đúng thứ bạn muốn</span></h1>
+        <h1>OpenRec<span>A lightweight Windows screen recorder that records exactly what you want</span></h1>
       </div>
       <div>
-        <p class="lead">Quay toàn màn hình, một vùng, một cửa sổ, hoặc chỉ những ứng dụng bạn chọn. Thu cả âm thanh máy tính và micro, thêm hiệu ứng chuột cho video hướng dẫn, chụp màn hình và vẽ chú thích như Snipping Tool. Không giới hạn thời gian, không watermark, không cần tài khoản.</p>
+        <p class="lead">Record the full screen, a region, a single window, or only the apps you choose. Capture system sound and microphone, add mouse effects for tutorials, and take Snipping Tool-style screenshots with annotations. No time limit, no watermark, no account.</p>
         <div class="cta">
-          <a class="btn main" href="https://github.com/nd-tan/openrec-releases/releases/latest">Tải cho Windows</a>
-          <a class="btn ghost" href="#documents">Đọc hướng dẫn sử dụng</a>
+          <a class="btn main" href="https://github.com/nd-tan/openrec-releases/releases/latest">Download for Windows</a>
+          <a class="btn ghost" href="#documents">Read the user guide</a>
         </div>
-        <p class="meta">Phiên bản <span data-version>0.4.0</span> · Windows 10 và 11, 64-bit · miễn phí</p>
+        <p class="meta">Version <span data-version>0.4.0</span> · Windows 10 and 11, 64-bit · free</p>
       </div>
     </div>
     <div class="win">
       <div class="bar"><i></i><i></i><i></i><b>OpenRec · Dashboard</b></div>
-      <img src="assets/screens/selected-apps.png" width="1920" height="1110" alt="Màn hình chính của OpenRec ở chế độ Selected apps: danh sách ứng dụng có checkbox, hai ứng dụng Notes và Slides được chọn, phần còn lại được làm mờ.">
+      <img src="assets/screens/selected-apps.png" width="1920" height="1110" alt="OpenRec's main screen in Selected apps mode: a checkbox list of apps, with Notes and Slides ticked and everything else blurred.">
     </div>
   </div>
 </header>
 
-<section class="facts" aria-label="Tóm tắt">
-  <div><b>4 chế độ quay</b><span>toàn màn hình, nhiều ứng dụng, một cửa sổ, một vùng</span></div>
-  <div><b>&lt; 1% CPU</b><span>mã hóa bằng phần cứng, che và làm mờ trên GPU</span></div>
-  <div><b>0 giới hạn</b><span>không giới hạn thời gian, không watermark</span></div>
-  <div><b>0 dữ liệu gửi đi</b><span>không tài khoản, mọi thứ ở trên máy bạn</span></div>
+<section class="facts" aria-label="Summary">
+  <div><b>4 capture modes</b><span>full screen, several apps, one window, a region</span></div>
+  <div><b>&lt; 1% CPU</b><span>hardware encoding, masking and blur on the GPU</span></div>
+  <div><b>No limits</b><span>no time limit, no watermark</span></div>
+  <div><b>Nothing sent out</b><span>no account, everything stays on your PC</span></div>
 </section>
 
 <main>
@@ -150,63 +150,63 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
   <div class="wrap">
     <article class="feat">
       <div class="txt">
-        <span class="tag">MỚI · 0.4.0</span>
-        <h3>Chỉ quay những ứng dụng bạn chọn</h3>
-        <p>Tick các ứng dụng cần quay trong danh sách. Trong video chỉ còn cửa sổ của các ứng dụng đó, phần còn lại của màn hình (desktop, taskbar, thông báo, ứng dụng khác) được che đen hoặc làm mờ.</p>
+        <span class="tag">NEW · 0.4.0</span>
+        <h3>Record only the apps you choose</h3>
+        <p>Tick the apps to record in the list. Only their windows appear in the video; the rest of the screen (desktop, taskbar, notifications, other apps) is blacked out or blurred.</p>
         <ul>
-          <li>Mọi cửa sổ bật lên từ ứng dụng đã chọn cũng được quay: hộp thoại, popup, menu, cửa sổ mới, chương trình con</li>
-          <li>Kéo, di chuyển, phóng to cửa sổ trong lúc quay vẫn được ghi đúng</li>
+          <li>Every window opened by a selected app is recorded too: dialogs, popups, menus, new windows, child programs</li>
+          <li>Dragging, moving or maximizing windows while recording is captured correctly</li>
         </ul>
       </div>
       <div class="pair">
-        <div class="shot"><img loading="lazy" src="assets/screens/result-apps-blur.png" width="1920" height="1080" alt="Kết quả: cửa sổ Slides và Notes rõ nét, phần còn lại của màn hình bị làm mờ."></div>
-        <p class="cap">Video quay ở chế độ Selected apps với "Everything else: Blurred" (minh họa trên màn hình mẫu).</p>
+        <div class="shot"><img loading="lazy" src="assets/screens/result-apps-blur.png" width="1920" height="1080" alt="Result: the Slides and Notes windows are sharp, the rest of the screen is blurred."></div>
+        <p class="cap">A video recorded in Selected apps mode with "Everything else: Blurred" (shown on a sample desktop).</p>
       </div>
     </article>
 
     <article class="feat flip">
       <div class="txt">
-        <h3>Chọn vùng quay bằng chuột</h3>
-        <p>Màn hình được đóng băng thành ảnh, bạn kéo để vẽ khung, kéo bên trong để di chuyển, kéo 8 tay nắm để đổi kích thước. Có sẵn các cỡ 1920×1080, 1280×720, khung vuông, khung dọc cho video ngắn, hoặc nhập số chính xác.</p>
+        <h3>Pick the recording area with the mouse</h3>
+        <p>The screen freezes into an image; drag to draw a frame, drag inside it to move it, drag the 8 handles to resize it. Presets include 1920×1080, 1280×720, square and portrait frames for short videos, or type exact numbers.</p>
         <ul>
-          <li>Nút <b>● Record</b> để vừa chọn xong là quay ngay</li>
-          <li>Phím mũi tên dịch khung từng pixel</li>
+          <li><b>● Record</b> starts recording the moment you're done picking</li>
+          <li>Arrow keys nudge the frame pixel by pixel</li>
         </ul>
       </div>
-      <div class="shot"><img loading="lazy" src="assets/screens/region-picker.png" width="1920" height="1080" alt="Khung chọn vùng quay bao quanh cửa sổ trình chiếu, có thanh công cụ nhập kích thước."></div>
+      <div class="shot"><img loading="lazy" src="assets/screens/region-picker.png" width="1920" height="1080" alt="The area picker framing a presentation window, with a toolbar for entering the size."></div>
     </article>
 
     <article class="feat">
       <div class="txt">
-        <h3>Hiệu ứng chuột cho video hướng dẫn</h3>
-        <p>Một vòng sáng luôn đi theo con trỏ, và một vòng tròn lan ra mỗi lần bấm chuột, màu riêng cho chuột trái và phải. Người xem luôn biết bạn đang chỉ vào đâu và vừa bấm gì.</p>
+        <h3>Mouse effects for tutorials</h3>
+        <p>A glow follows the pointer, and a ring spreads out on every click, with separate colors for left and right clicks. Viewers always see where you're pointing and what you just clicked.</p>
         <ul>
-          <li>Chỉ vẽ vào video, không hiện lên màn hình thật</li>
-          <li>Chỉnh màu, kích thước, độ đậm trong Settings</li>
+          <li>Drawn only into the video, never on your real screen</li>
+          <li>Color, size and opacity are adjustable in Settings</li>
         </ul>
       </div>
-      <div class="shot"><img loading="lazy" src="assets/screens/result-mouse-effects.png" width="1920" height="1080" alt="Con trỏ chuột có vòng sáng vàng và vòng tròn đỏ lan ra khi bấm."></div>
+      <div class="shot"><img loading="lazy" src="assets/screens/result-mouse-effects.png" width="1920" height="1080" alt="The mouse pointer with a yellow glow and red rings spreading out from a click."></div>
     </article>
 
     <article class="feat flip">
       <div class="txt">
-        <h3>Chụp màn hình và vẽ chú thích</h3>
-        <p>Bấm <kbd>F12</kbd> hoặc nút Screenshot: chọn một vùng, một cửa sổ hoặc cả màn hình, tô bằng bút hoặc bút dạ, rồi copy thẳng vào clipboard để dán vào Word, Teams, Zalo, hoặc lưu thành PNG.</p>
+        <h3>Screenshots with annotations</h3>
+        <p>Press <kbd>F12</kbd> or the Screenshot button: pick an area, a window or the full screen, draw with the pen or highlighter, then copy straight to the clipboard to paste into Word, Teams or chat apps, or save as PNG.</p>
       </div>
-      <div class="shot"><img loading="lazy" src="assets/screens/snip.png" width="1920" height="1080" alt="Công cụ chụp màn hình đang chọn cửa sổ Ghi chú, tiêu đề được tô bút dạ vàng, thanh công cụ có Pen, Marker, Copy, Save."></div>
+      <div class="shot"><img loading="lazy" src="assets/screens/snip.png" width="1920" height="1080" alt="The screenshot tool selecting a Notes window, its title highlighted in yellow, with a toolbar offering Pen, Marker, Copy and Save."></div>
     </article>
 
     <article class="feat">
       <div class="txt">
-        <h3>Âm thanh rõ, ghi dài không lo</h3>
-        <p>Thu âm thanh máy tính và micro, bật tắt riêng, trộn chung một track AAC có bộ chống vỡ tiếng. Video H.264 hoặc HEVC, 15 đến 60 fps, ưu tiên mã hóa bằng card đồ họa để máy vẫn mượt.</p>
+        <h3>Clear audio, worry-free long recordings</h3>
+        <p>Capture system sound and microphone, each on or off, mixed into one AAC track with a limiter against clipping. H.264 or HEVC video at 15 to 60 fps, encoded on the graphics card where possible so your PC stays smooth.</p>
         <ul>
-          <li>Tự chia file theo đoạn 30 phút, mất điện cũng không mất cả buổi</li>
-          <li>Kiểm tra dung lượng ổ đĩa, tự dừng an toàn khi gần đầy</li>
-          <li>Phím tắt <kbd>F9</kbd> bắt đầu, <kbd>F10</kbd> dừng, <kbd>F11</kbd> tạm dừng</li>
+          <li>Files are split into 30-minute segments, so a power cut doesn't cost you the whole session</li>
+          <li>Disk space is checked, and recording stops safely when the disk is nearly full</li>
+          <li>Hotkeys: <kbd>F9</kbd> start, <kbd>F10</kbd> stop, <kbd>F11</kbd> pause</li>
         </ul>
       </div>
-      <div class="shot"><img loading="lazy" src="assets/screens/dashboard-recording.png" width="1920" height="840" alt="OpenRec đang ghi: đồng hồ 00:12:34 màu đỏ, bộ mã hóa Intel Quick Sync."></div>
+      <div class="shot"><img loading="lazy" src="assets/screens/dashboard-recording.png" width="1920" height="840" alt="OpenRec recording: a red 00:12:34 timer, Intel Quick Sync encoder."></div>
     </article>
   </div>
 </section>
@@ -214,16 +214,16 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
 <section class="band" id="screens" style="background:var(--panel)">
   <div class="wrap">
     <div class="intro">
-      <h2>Xem OpenRec làm việc</h2>
-      <p>Ảnh chụp giao diện thật của phiên bản 0.4.0 với dữ liệu mẫu. Tên ứng dụng, tệp và nội dung trên màn hình chỉ là ví dụ.</p>
+      <h2>See OpenRec at work</h2>
+      <p>Screenshots of the real version 0.4.0 interface with sample data. App names, files and on-screen content are only examples.</p>
     </div>
-    <div class="gnav"><button type="button" id="prev" aria-label="Ảnh trước">←</button><button type="button" id="next" aria-label="Ảnh sau">→</button></div>
-    <div class="gallery" id="gallery" tabindex="0" aria-label="Ảnh chụp màn hình">
-      <figure><div class="shot"><img loading="lazy" src="assets/screens/dashboard.png" width="1920" height="840" alt="Dashboard"></div><figcaption>Dashboard: chọn chế độ quay, màn hình, âm thanh, bấm Start.</figcaption></figure>
-      <figure><div class="shot"><img loading="lazy" src="assets/screens/selected-apps.png" width="1920" height="1110" alt="Selected apps"></div><figcaption>Selected apps: tick các ứng dụng cần quay.</figcaption></figure>
-      <figure><div class="shot"><img loading="lazy" src="assets/screens/result-apps-black.png" width="1920" height="1080" alt="Kết quả che đen"></div><figcaption>Kết quả với "Hidden (black)": chỉ còn cửa sổ của ứng dụng đã chọn.</figcaption></figure>
-      <figure><div class="shot"><img loading="lazy" src="assets/screens/recordings.png" width="1920" height="840" alt="Recordings"></div><figcaption>Recordings: xem, mở thư mục, đổi tên, xóa bản ghi.</figcaption></figure>
-      <figure><div class="shot"><img loading="lazy" src="assets/screens/settings-mouse-effects.png" width="1320" height="390" alt="Cài đặt hiệu ứng chuột"></div><figcaption>Settings → Mouse effects: màu, kích thước, độ đậm.</figcaption></figure>
+    <div class="gnav"><button type="button" id="prev" aria-label="Previous screenshot">←</button><button type="button" id="next" aria-label="Next screenshot">→</button></div>
+    <div class="gallery" id="gallery" tabindex="0" aria-label="Screenshots">
+      <figure><div class="shot"><img loading="lazy" src="assets/screens/dashboard.png" width="1920" height="840" alt="Dashboard"></div><figcaption>Dashboard: pick the capture mode, display and audio, then press Start.</figcaption></figure>
+      <figure><div class="shot"><img loading="lazy" src="assets/screens/selected-apps.png" width="1920" height="1110" alt="Selected apps"></div><figcaption>Selected apps: tick the apps to record.</figcaption></figure>
+      <figure><div class="shot"><img loading="lazy" src="assets/screens/result-apps-black.png" width="1920" height="1080" alt="Blacked-out result"></div><figcaption>Result with "Hidden (black)": only the selected apps' windows remain.</figcaption></figure>
+      <figure><div class="shot"><img loading="lazy" src="assets/screens/recordings.png" width="1920" height="840" alt="Recordings"></div><figcaption>Recordings: play, open folder, rename, delete.</figcaption></figure>
+      <figure><div class="shot"><img loading="lazy" src="assets/screens/settings-mouse-effects.png" width="1320" height="390" alt="Mouse effect settings"></div><figcaption>Settings → Mouse effects: color, size, opacity.</figcaption></figure>
     </div>
   </div>
 </section>
@@ -231,48 +231,48 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
 <section class="band dark" id="download">
   <div class="wrap dl">
     <div>
-      <h2>Tải về</h2>
-      <p class="lead">Mỗi phiên bản có ghi chú thay đổi chi tiết bằng tiếng Việt và mã SHA-256 của bộ cài để bạn kiểm tra file tải về.</p>
+      <h2>Download</h2>
+      <p class="lead">Every version comes with detailed release notes and the installer's SHA-256, so you can check your download.</p>
       <ol class="steps">
-        <li>Tải <code>OpenRec_x.y.z_x64-setup.exe</code> ở mục <b>Assets</b> của phiên bản mới nhất.</li>
-        <li>Chạy file cài đặt. Không cần quyền Administrator; cài đè bản cũ vẫn giữ cài đặt và bản ghi.</li>
-        <li>Nếu Windows SmartScreen cảnh báo, chọn <b>More info → Run anyway</b> (bộ cài chưa ký số).</li>
+        <li>Download <code>OpenRec_x.y.z_x64-setup.exe</code> from the <b>Assets</b> of the latest version.</li>
+        <li>Run the installer. No Administrator rights needed; installing over an older version keeps your settings and recordings.</li>
+        <li>If Windows SmartScreen warns you, choose <b>More info → Run anyway</b> (the installer is not code-signed yet).</li>
       </ol>
       <div class="cta">
-        <a class="btn main" href="https://github.com/nd-tan/openrec-releases/releases/latest">Phiên bản mới nhất trên GitHub</a>
-        <a class="btn ghost" href="https://github.com/nd-tan/openrec-releases/releases">Tất cả phiên bản</a>
+        <a class="btn main" href="https://github.com/nd-tan/openrec-releases/releases/latest">Latest version on GitHub</a>
+        <a class="btn ghost" href="https://github.com/nd-tan/openrec-releases/releases">All versions</a>
       </div>
     </div>
     <div class="rows">
-      <div><span>Phiên bản hiện tại</span><span data-version>0.4.0</span></div>
-      <div><span>Hệ điều hành</span><span>Windows 10 (1903+) hoặc 11, 64-bit</span></div>
-      <div><span>Thành phần cần có</span><span>Microsoft Edge WebView2 (có sẵn trên Windows 11)</span></div>
-      <div><span>Dung lượng bộ cài</span><span>khoảng 3 MB</span></div>
-      <div><span>Giá</span><span>Miễn phí</span></div>
+      <div><span>Current version</span><span data-version>0.4.0</span></div>
+      <div><span>Operating system</span><span>Windows 10 (1903+) or 11, 64-bit</span></div>
+      <div><span>Requires</span><span>Microsoft Edge WebView2 (built into Windows 11)</span></div>
+      <div><span>Installer size</span><span>about 3 MB</span></div>
+      <div><span>Price</span><span>Free</span></div>
     </div>
   </div>
 </section>
 
 <section class="band" id="documents">
   <div class="wrap">
-    <h2>Tài liệu</h2>
-    <p style="color:var(--soft);margin-top:12px;max-width:70ch">Cả hai tài liệu viết cho phiên bản 0.4.0, bằng tiếng Việt, có ảnh chụp giao diện thật.</p>
+    <h2>Documents</h2>
+    <p style="color:var(--soft);margin-top:12px;max-width:70ch">Both documents cover version 0.4.0 and include screenshots of the real interface. They are currently written in Vietnamese.</p>
     <div class="docs">
       <div class="doc">
-        <h3>Hướng dẫn sử dụng</h3>
-        <p>Hướng dẫn từng bước: cài đặt, quay toàn màn hình, quay nhiều ứng dụng, chọn vùng, quay một cửa sổ, âm thanh, hiệu ứng chuột, chụp màn hình, quản lý bản ghi, phím tắt, cài đặt và xử lý sự cố.</p>
-        <span class="pages">Tiếng Việt · PDF và Word</span>
+        <h3>User guide</h3>
+        <p>Step by step: installing, recording the full screen, several apps, a region or one window, audio, mouse effects, screenshots, managing recordings, hotkeys, settings and troubleshooting.</p>
+        <span class="pages">Vietnamese · PDF and Word</span>
         <div class="cta">
-          <a class="btn main" href="docs/OpenRec-Huong-dan-su-dung.pdf">Tải PDF</a>
+          <a class="btn main" href="docs/OpenRec-Huong-dan-su-dung.pdf">Download PDF</a>
           <a class="btn plain" href="docs/OpenRec-Huong-dan-su-dung.docx">Word (.docx)</a>
         </div>
       </div>
       <div class="doc">
-        <h3>Giới thiệu sản phẩm</h3>
-        <p>Tổng quan ngắn cho người đang cân nhắc dùng OpenRec: vấn đề nó giải quyết, các tính năng chính, quyền riêng tư, hiệu năng, ai nên dùng và tổng quan kỹ thuật.</p>
-        <span class="pages">Tiếng Việt · PDF và Word</span>
+        <h3>Product introduction</h3>
+        <p>A short overview for anyone considering OpenRec: the problems it solves, main features, privacy, performance, who it's for and a technical overview.</p>
+        <span class="pages">Vietnamese · PDF and Word</span>
         <div class="cta">
-          <a class="btn main" href="docs/OpenRec-Gioi-thieu-san-pham.pdf">Tải PDF</a>
+          <a class="btn main" href="docs/OpenRec-Gioi-thieu-san-pham.pdf">Download PDF</a>
           <a class="btn plain" href="docs/OpenRec-Gioi-thieu-san-pham.docx">Word (.docx)</a>
         </div>
       </div>
@@ -283,19 +283,19 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
 <section class="band" id="donate" style="background:var(--panel)">
   <div class="wrap give">
     <div>
-      <h2>Ủng hộ dự án</h2>
-      <p>OpenRec miễn phí và sẽ luôn miễn phí. Nếu công cụ giúp ích cho bạn, bạn có thể ủng hộ việc phát triển bằng cách chuyển khoản: quét mã QR bằng bất kỳ ứng dụng ngân hàng nào tại Việt Nam (VietQR, Napas 247).</p>
-      <p>Chủ tài khoản: <strong>NGUYEN DUC TAN</strong></p>
+      <h2>Support the project</h2>
+      <p>OpenRec is free and will stay free. If it helps you, you can support its development with a bank transfer: scan the QR code with any Vietnamese banking app (VietQR, Napas 247).</p>
+      <p>Account holder: <strong>NGUYEN DUC TAN</strong></p>
     </div>
-    <figure class="qr"><img src="assets/donate-qr.png" width="702" height="890" alt="Mã VietQR để chuyển khoản cho NGUYEN DUC TAN"><figcaption>Quét để ủng hộ</figcaption></figure>
+    <figure class="qr"><img src="assets/donate-qr.png" width="702" height="890" alt="VietQR code for a transfer to NGUYEN DUC TAN"><figcaption>Scan to support</figcaption></figure>
   </div>
 </section>
 </main>
 
 <footer class="band dark" style="padding-block:28px">
   <div class="wrap">
-    <span>OpenRec · phần mềm miễn phí cho Windows</span>
-    <span><a href="https://github.com/nd-tan/openrec-releases/releases">Các phiên bản</a> · <a href="#documents">Tài liệu</a> · <a href="#donate">Ủng hộ</a></span>
+    <span>OpenRec · free software for Windows</span>
+    <span><a href="https://github.com/nd-tan/openrec-releases/releases">Versions</a> · <a href="#documents">Documents</a> · <a href="#donate">Support</a></span>
   </div>
 </footer>
 

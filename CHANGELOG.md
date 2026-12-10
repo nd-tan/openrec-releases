@@ -16,7 +16,7 @@ How to write it: add new changes under **[Unreleased]**. Running
 
 ## [Unreleased]
 
-## [0.5.1] - 2026-12-10 - OpenRec 0.5.1 - Edit marks after drawing, faster screenshot tool
+## [0.5.1] - 2026-12-10 - Edit marks after drawing, faster screenshot tool
 
 ### Added
 - **Change a mark after drawing it.** Click a rectangle, circle, arrow or text to select it:

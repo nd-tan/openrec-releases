@@ -22,7 +22,9 @@ Phiên bản mới nhất ở đầu bảng. Bấm số phiên bản để xem g
 
 | Phiên bản | Ngày | Nội dung chính | Tải về |
 |---|---|---|---|
-| **[0.2.0](https://github.com/nd-tan/openrec-releases/releases/tag/v0.2.0)** (mới nhất) | 2026-12-09 | Hiệu ứng chuột | Chỉ có ghi chú |
+| **[0.4.0](https://github.com/nd-tan/openrec-releases/releases/tag/v0.4.0)** (mới nhất) | 2026-12-09 | Quay nhiều ứng dụng cùng lúc | [Bộ cài](https://github.com/nd-tan/openrec-releases/releases/download/v0.4.0/OpenRec_0.4.0_x64-setup.exe) |
+| [0.3.0](https://github.com/nd-tan/openrec-releases/releases/tag/v0.3.0) | 2026-12-09 | Chọn vùng bằng chuột, chụp màn hình kiểu Snipping | Chỉ có ghi chú |
+| [0.2.0](https://github.com/nd-tan/openrec-releases/releases/tag/v0.2.0) | 2026-12-09 | Hiệu ứng chuột | Chỉ có ghi chú |
 | [0.1.0](https://github.com/nd-tan/openrec-releases/releases/tag/v0.1.0) | 2026-12-09 | Bản đầu tiên | Chỉ có ghi chú |
 
 ### Ủng hộ dự án

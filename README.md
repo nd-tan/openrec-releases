@@ -22,7 +22,8 @@ Newest first. Click a version for its detailed notes.
 
 | Version | Date | Highlights | Download |
 |---|---|---|---|
-| **[0.4.0](https://github.com/nd-tan/openrec-releases/releases/tag/v0.4.0)** (latest) | 2026-12-09 | Record several apps at once | [Installer](https://github.com/nd-tan/openrec-releases/releases/download/v0.4.0/OpenRec_0.4.0_x64-setup.exe) |
+| **[0.5.0](https://github.com/nd-tan/openrec-releases/releases/tag/v0.5.0)** (latest) | 2026-12-10 | Screenshots on every display, shapes and text, update check | [Installer](https://github.com/nd-tan/openrec-releases/releases/download/v0.5.0/OpenRec_0.5.0_x64-setup.exe) |
+| [0.4.0](https://github.com/nd-tan/openrec-releases/releases/tag/v0.4.0) | 2026-12-09 | Record several apps at once | [Installer](https://github.com/nd-tan/openrec-releases/releases/download/v0.4.0/OpenRec_0.4.0_x64-setup.exe) |
 | [0.3.0](https://github.com/nd-tan/openrec-releases/releases/tag/v0.3.0) | 2026-12-09 | Pick the area with the mouse, Snipping-style screenshots | Notes only |
 | [0.2.0](https://github.com/nd-tan/openrec-releases/releases/tag/v0.2.0) | 2026-12-09 | Mouse effects | Notes only |
 | [0.1.0](https://github.com/nd-tan/openrec-releases/releases/tag/v0.1.0) | 2026-12-09 | First release | Notes only |

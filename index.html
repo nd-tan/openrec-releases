@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenRec – Trình quay màn hình nhẹ cho Windows</title>
+<meta name="description" content="OpenRec: trình quay màn hình miễn phí cho Windows 10/11. Quay toàn màn hình, một vùng, một cửa sổ hoặc chỉ các ứng dụng được chọn; âm thanh hệ thống và micro; hiệu ứng chuột; chụp màn hình kiểu Snipping Tool.">
+<link rel="icon" type="image/png" href="assets/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE  product site, plain and concrete, for people who record tutorials, meetings and demos
+   IDEA   the app's own dark window is the hero; its red record button is the accent
+   COLOUR ink ground #11141b for hero and footer, white body, record red #ef4444, warm amber #ffb020 for mouse effects
+   TYPE   Be Vietnam Pro (good Vietnamese diacritics) 700 headings, 400 text
+   LAYOUT nav, hero, facts, feature rows alternating, gallery, download, documents, donate, footer; phone stacks */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1016);--ink:light-dark(#141821,#e8ecf2);--soft:light-dark(#525b6b,#a3adbd);--line:light-dark(#e3e6ec,#252b36);--panel:light-dark(#f5f6f9,#141922);--deep:#11141b;--red:#ef4444;--red2:#ff6b5b;--amber:#ffb020;--link:light-dark(#c42b2b,#ff8a80)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Be Vietnam Pro",system-ui,"Segoe UI",sans-serif;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--link)}
+h1,h2,h3{letter-spacing:-.02em;line-height:1.15;margin:0;text-wrap:balance;font-weight:700}
+h2{font-size:clamp(28px,3.4vw,40px)}
+h3{font-size:21px}
+p{margin:0}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.dark{background:var(--deep);color:#e9edf3}
+.dark a{color:#ffb4ab}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--deep) 94%,transparent);backdrop-filter:blur(8px);padding:10px max(5vw,16px);border-bottom:1px solid #232937}
+nav .wrap{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:700;font-size:18px}
+.brand img{width:30px;height:30px}
+.links{display:flex;gap:4px 18px;flex-wrap:wrap;margin-left:auto}
+.links a{color:#c9d0db;text-decoration:none;font-size:15px;padding:8px 0}
+.links a:hover{color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 20px;border-radius:10px;font:600 16px "Be Vietnam Pro",sans-serif;text-decoration:none;border:1px solid transparent;white-space:nowrap}
+.btn.main{background:linear-gradient(135deg,var(--red2),var(--red));color:#fff}
+.btn.main:hover{filter:brightness(1.08)}
+.btn.ghost{border-color:#3e4656;color:#fff}
+.btn.ghost:hover{background:#1c222d}
+.btn.plain{border-color:var(--line);color:var(--ink);background:var(--bg)}
+.btn.plain:hover{border-color:var(--red)}
+.btn:focus-visible,.links a:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.hero{padding-bottom:0}
+.hero .top{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px 48px;align-items:end}
+.hero h1{font-size:clamp(38px,5.2vw,64px);color:#fff}
+.hero h1 span{display:block;font-size:.48em;font-weight:500;color:#b8c0cc;margin-top:12px;letter-spacing:-.01em}
+.hero .lead{font-size:18px;color:#c9d0db;max-width:60ch}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.meta{margin-top:14px;font-size:14px;color:#9aa4b3}
+.win{margin-top:clamp(28px,4vw,48px);border-radius:12px 12px 0 0;overflow:hidden;border:1px solid #2b3240;border-bottom:0;box-shadow:0 -20px 60px -30px #ef4444aa;background:#0f131a}
+.win .bar{display:flex;align-items:center;gap:8px;padding:9px 14px;background:#1a1f29;font-size:13px;color:#9aa4b3}
+.win .bar i{width:11px;height:11px;border-radius:50%;background:#2f3644}
+.win .bar b{font-weight:500;margin-left:8px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(11em,1fr));gap:1px;background:var(--line);border-block:1px solid var(--line)}
+.facts div{background:var(--bg);padding:20px max(2vw,16px)}
+.facts b{display:block;font-weight:700;font-size:22px}
+.facts span{color:var(--soft);font-size:15px}
+.feat{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:28px 56px;align-items:center;padding-block:clamp(28px,4vw,52px);border-top:1px solid var(--line)}
+.feat:first-of-type{border-top:0}
+.feat.flip .txt{order:2}
+.feat h3{margin-bottom:12px}
+.feat p{color:var(--soft)}
+.feat ul{margin:14px 0 0;padding-left:20px}
+.feat li{margin:6px 0}
+.tag{display:inline-block;font-size:13px;font-weight:600;color:var(--red);margin-bottom:8px;letter-spacing:.02em}
+.shot{border-radius:10px;overflow:hidden;border:1px solid var(--line);box-shadow:0 18px 40px -24px #11141b66}
+.pair{display:grid;gap:12px}
+.cap{font-size:13px;color:var(--soft);margin-top:6px}
+kbd{font:600 13px Consolas,monospace;border:1px solid var(--line);border-bottom-width:2px;border-radius:5px;padding:1px 6px;background:var(--panel)}
+.intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 56px;align-items:end;margin-bottom:16px}
+.intro p{color:var(--soft)}
+.gallery{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}
+.gallery figure{flex:0 0 min(78%,620px);margin:0;scroll-snap-align:start}
+.gallery figcaption{font-size:14px;color:var(--soft);margin-top:8px}
+.gnav{display:flex;gap:8px;justify-content:flex-end;margin-bottom:12px}
+.gnav button{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-size:18px;cursor:pointer}
+.gnav button:hover{border-color:var(--red)}
+.dl{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px 56px;align-items:start}
+.dl .lead{color:#c9d0db;margin-top:14px}
+.steps{margin:18px 0 0;padding-left:20px;color:#c9d0db}
+.steps li{margin:6px 0}
+.rows{border-top:1px solid #2b3240}
+.rows div{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid #2b3240;font-size:15px}
+.rows span:first-child{color:#9aa4b3}
+.docs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:28px}
+.doc{border:1px solid var(--line);border-radius:12px;padding:24px;background:var(--panel);display:flex;flex-direction:column;gap:12px}
+.doc p{color:var(--soft)}
+.doc .pages{font-size:14px;color:var(--soft)}
+.doc .cta{margin-top:auto}
+.give{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px 56px;align-items:center}
+.give p{color:var(--soft);margin-top:12px;max-width:60ch}
+.qr{background:#fff;border-radius:16px;padding:14px;border:1px solid var(--line);width:min(300px,100%);margin:0}
+.qr figcaption{color:#141821;text-align:center;font-size:14px;margin-top:8px;font-weight:600}
+footer{font-size:14px;color:#9aa4b3}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between}
+@media(max-width:860px){.hero .top,.feat,.dl,.intro,.give{grid-template-columns:minmax(0,1fr)}.feat.flip .txt{order:0}.docs{grid-template-columns:minmax(0,1fr)}.links{margin-left:0;width:100%}}
+@media(max-width:600px){.hero .cta .btn{flex:1 1 100%}.gallery figure{flex-basis:88%}.qr{margin-inline:auto}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav aria-label="Chính">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="assets/icon.png" alt="">OpenRec</a>
+    <div class="links">
+      <a href="#features">Tính năng</a>
+      <a href="#screens">Hình ảnh</a>
+      <a href="#download">Tải về</a>
+      <a href="#documents">Tài liệu</a>
+      <a href="#donate">Ủng hộ</a>
+    </div>
+  </div>
+</nav>
+
+<header class="band dark hero" id="top">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <h1>OpenRec<span>Quay màn hình Windows gọn nhẹ, quay đúng thứ bạn muốn</span></h1>
+      </div>
+      <div>
+        <p class="lead">Quay toàn màn hình, một vùng, một cửa sổ, hoặc chỉ những ứng dụng bạn chọn. Thu cả âm thanh máy tính và micro, thêm hiệu ứng chuột cho video hướng dẫn, chụp màn hình và vẽ chú thích như Snipping Tool. Không giới hạn thời gian, không watermark, không cần tài khoản.</p>
+        <div class="cta">
+          <a class="btn main" href="https://github.com/nd-tan/openrec-releases/releases/latest">Tải cho Windows</a>
+          <a class="btn ghost" href="#documents">Đọc hướng dẫn sử dụng</a>
+        </div>
+        <p class="meta">Phiên bản <span data-version>0.4.0</span> · Windows 10 và 11, 64-bit · miễn phí</p>
+      </div>
+    </div>
+    <div class="win">
+      <div class="bar"><i></i><i></i><i></i><b>OpenRec · Dashboard</b></div>
+      <img src="assets/screens/selected-apps.png" width="1920" height="1110" alt="Màn hình chính của OpenRec ở chế độ Selected apps: danh sách ứng dụng có checkbox, hai ứng dụng Notes và Slides được chọn, phần còn lại được làm mờ.">
+    </div>
+  </div>
+</header>
+
+<section class="facts" aria-label="Tóm tắt">
+  <div><b>4 chế độ quay</b><span>toàn màn hình, nhiều ứng dụng, một cửa sổ, một vùng</span></div>
+  <div><b>&lt; 1% CPU</b><span>mã hóa bằng phần cứng, che và làm mờ trên GPU</span></div>
+  <div><b>0 giới hạn</b><span>không giới hạn thời gian, không watermark</span></div>
+  <div><b>0 dữ liệu gửi đi</b><span>không tài khoản, mọi thứ ở trên máy bạn</span></div>
+</section>
+
+<main>
+<section class="band" id="features">
+  <div class="wrap">
+    <article class="feat">
+      <div class="txt">
+        <span class="tag">MỚI · 0.4.0</span>
+        <h3>Chỉ quay những ứng dụng bạn chọn</h3>
+        <p>Tick các ứng dụng cần quay trong danh sách. Trong video chỉ còn cửa sổ của các ứng dụng đó, phần còn lại của màn hình (desktop, taskbar, thông báo, ứng dụng khác) được che đen hoặc làm mờ.</p>
+        <ul>
+          <li>Mọi cửa sổ bật lên từ ứng dụng đã chọn cũng được quay: hộp thoại, popup, menu, cửa sổ mới, chương trình con</li>
+          <li>Kéo, di chuyển, phóng to cửa sổ trong lúc quay vẫn được ghi đúng</li>
+        </ul>
+      </div>
+      <div class="pair">
+        <div class="shot"><img loading="lazy" src="assets/screens/result-apps-blur.png" width="1920" height="1080" alt="Kết quả: cửa sổ Slides và Notes rõ nét, phần còn lại của màn hình bị làm mờ."></div>
+        <p class="cap">Video quay ở chế độ Selected apps với "Everything else: Blurred" (minh họa trên màn hình mẫu).</p>
+      </div>
+    </article>
+
+    <article class="feat flip">
+      <div class="txt">
+        <h3>Chọn vùng quay bằng chuột</h3>
+        <p>Màn hình được đóng băng thành ảnh, bạn kéo để vẽ khung, kéo bên trong để di chuyển, kéo 8 tay nắm để đổi kích thước. Có sẵn các cỡ 1920×1080, 1280×720, khung vuông, khung dọc cho video ngắn, hoặc nhập số chính xác.</p>
+        <ul>
+          <li>Nút <b>● Record</b> để vừa chọn xong là quay ngay</li>
+          <li>Phím mũi tên dịch khung từng pixel</li>
+        </ul>
+      </div>
+      <div class="shot"><img loading="lazy" src="assets/screens/region-picker.png" width="1920" height="1080" alt="Khung chọn vùng quay bao quanh cửa sổ trình chiếu, có thanh công cụ nhập kích thước."></div>
+    </article>
+
+    <article class="feat">
+      <div class="txt">
+        <h3>Hiệu ứng chuột cho video hướng dẫn</h3>
+        <p>Một vòng sáng luôn đi theo con trỏ, và một vòng tròn lan ra mỗi lần bấm chuột, màu riêng cho chuột trái và phải. Người xem luôn biết bạn đang chỉ vào đâu và vừa bấm gì.</p>
+        <ul>
+          <li>Chỉ vẽ vào video, không hiện lên màn hình thật</li>
+          <li>Chỉnh màu, kích thước, độ đậm trong Settings</li>
+        </ul>
+      </div>
+      <div class="shot"><img loading="lazy" src="assets/screens/result-mouse-effects.png" width="1920" height="1080" alt="Con trỏ chuột có vòng sáng vàng và vòng tròn đỏ lan ra khi bấm."></div>
+    </article>
+
+    <article class="feat flip">
+      <div class="txt">
+        <h3>Chụp màn hình và vẽ chú thích</h3>
+        <p>Bấm <kbd>F12</kbd> hoặc nút Screenshot: chọn một vùng, một cửa sổ hoặc cả màn hình, tô bằng bút hoặc bút dạ, rồi copy thẳng vào clipboard để dán vào Word, Teams, Zalo, hoặc lưu thành PNG.</p>
+      </div>
+      <div class="shot"><img loading="lazy" src="assets/screens/snip.png" width="1920" height="1080" alt="Công cụ chụp màn hình đang chọn cửa sổ Ghi chú, tiêu đề được tô bút dạ vàng, thanh công cụ có Pen, Marker, Copy, Save."></div>
+    </article>
+
+    <article class="feat">
+      <div class="txt">
+        <h3>Âm thanh rõ, ghi dài không lo</h3>
+        <p>Thu âm thanh máy tính và micro, bật tắt riêng, trộn chung một track AAC có bộ chống vỡ tiếng. Video H.264 hoặc HEVC, 15 đến 60 fps, ưu tiên mã hóa bằng card đồ họa để máy vẫn mượt.</p>
+        <ul>
+          <li>Tự chia file theo đoạn 30 phút, mất điện cũng không mất cả buổi</li>
+          <li>Kiểm tra dung lượng ổ đĩa, tự dừng an toàn khi gần đầy</li>
+          <li>Phím tắt <kbd>F9</kbd> bắt đầu, <kbd>F10</kbd> dừng, <kbd>F11</kbd> tạm dừng</li>
+        </ul>
+      </div>
+      <div class="shot"><img loading="lazy" src="assets/screens/dashboard-recording.png" width="1920" height="840" alt="OpenRec đang ghi: đồng hồ 00:12:34 màu đỏ, bộ mã hóa Intel Quick Sync."></div>
+    </article>
+  </div>
+</section>
+
+<section class="band" id="screens" style="background:var(--panel)">
+  <div class="wrap">
+    <div class="intro">
+      <h2>Xem OpenRec làm việc</h2>
+      <p>Ảnh chụp giao diện thật của phiên bản 0.4.0 với dữ liệu mẫu. Tên ứng dụng, tệp và nội dung trên màn hình chỉ là ví dụ.</p>
+    </div>
+    <div class="gnav"><button type="button" id="prev" aria-label="Ảnh trước">←</button><button type="button" id="next" aria-label="Ảnh sau">→</button></div>
+    <div class="gallery" id="gallery" tabindex="0" aria-label="Ảnh chụp màn hình">
+      <figure><div class="shot"><img loading="lazy" src="assets/screens/dashboard.png" width="1920" height="840" alt="Dashboard"></div><figcaption>Dashboard: chọn chế độ quay, màn hình, âm thanh, bấm Start.</figcaption></figure>
+      <figure><div class="shot"><img loading="lazy" src="assets/screens/selected-apps.png" width="1920" height="1110" alt="Selected apps"></div><figcaption>Selected apps: tick các ứng dụng cần quay.</figcaption></figure>
+      <figure><div class="shot"><img loading="lazy" src="assets/screens/result-apps-black.png" width="1920" height="1080" alt="Kết quả che đen"></div><figcaption>Kết quả với "Hidden (black)": chỉ còn cửa sổ của ứng dụng đã chọn.</figcaption></figure>
+      <figure><div class="shot"><img loading="lazy" src="assets/screens/recordings.png" width="1920" height="840" alt="Recordings"></div><figcaption>Recordings: xem, mở thư mục, đổi tên, xóa bản ghi.</figcaption></figure>
+      <figure><div class="shot"><img loading="lazy" src="assets/screens/settings-mouse-effects.png" width="1320" height="390" alt="Cài đặt hiệu ứng chuột"></div><figcaption>Settings → Mouse effects: màu, kích thước, độ đậm.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="band dark" id="download">
+  <div class="wrap dl">
+    <div>
+      <h2>Tải về</h2>
+      <p class="lead">Mỗi phiên bản có ghi chú thay đổi chi tiết bằng tiếng Việt và mã SHA-256 của bộ cài để bạn kiểm tra file tải về.</p>
+      <ol class="steps">
+        <li>Tải <code>OpenRec_x.y.z_x64-setup.exe</code> ở mục <b>Assets</b> của phiên bản mới nhất.</li>
+        <li>Chạy file cài đặt. Không cần quyền Administrator; cài đè bản cũ vẫn giữ cài đặt và bản ghi.</li>
+        <li>Nếu Windows SmartScreen cảnh báo, chọn <b>More info → Run anyway</b> (bộ cài chưa ký số).</li>
+      </ol>
+      <div class="cta">
+        <a class="btn main" href="https://github.com/nd-tan/openrec-releases/releases/latest">Phiên bản mới nhất trên GitHub</a>
+        <a class="btn ghost" href="https://github.com/nd-tan/openrec-releases/releases">Tất cả phiên bản</a>
+      </div>
+    </div>
+    <div class="rows">
+      <div><span>Phiên bản hiện tại</span><span data-version>0.4.0</span></div>
+      <div><span>Hệ điều hành</span><span>Windows 10 (1903+) hoặc 11, 64-bit</span></div>
+      <div><span>Thành phần cần có</span><span>Microsoft Edge WebView2 (có sẵn trên Windows 11)</span></div>
+      <div><span>Dung lượng bộ cài</span><span>khoảng 3 MB</span></div>
+      <div><span>Giá</span><span>Miễn phí</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="documents">
+  <div class="wrap">
+    <h2>Tài liệu</h2>
+    <p style="color:var(--soft);margin-top:12px;max-width:70ch">Cả hai tài liệu viết cho phiên bản 0.4.0, bằng tiếng Việt, có ảnh chụp giao diện thật.</p>
+    <div class="docs">
+      <div class="doc">
+        <h3>Hướng dẫn sử dụng</h3>
+        <p>Hướng dẫn từng bước: cài đặt, quay toàn màn hình, quay nhiều ứng dụng, chọn vùng, quay một cửa sổ, âm thanh, hiệu ứng chuột, chụp màn hình, quản lý bản ghi, phím tắt, cài đặt và xử lý sự cố.</p>
+        <span class="pages">Tiếng Việt · PDF và Word</span>
+        <div class="cta">
+          <a class="btn main" href="docs/OpenRec-Huong-dan-su-dung.pdf">Tải PDF</a>
+          <a class="btn plain" href="docs/OpenRec-Huong-dan-su-dung.docx">Word (.docx)</a>
+        </div>
+      </div>
+      <div class="doc">
+        <h3>Giới thiệu sản phẩm</h3>
+        <p>Tổng quan ngắn cho người đang cân nhắc dùng OpenRec: vấn đề nó giải quyết, các tính năng chính, quyền riêng tư, hiệu năng, ai nên dùng và tổng quan kỹ thuật.</p>
+        <span class="pages">Tiếng Việt · PDF và Word</span>
+        <div class="cta">
+          <a class="btn main" href="docs/OpenRec-Gioi-thieu-san-pham.pdf">Tải PDF</a>
+          <a class="btn plain" href="docs/OpenRec-Gioi-thieu-san-pham.docx">Word (.docx)</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="donate" style="background:var(--panel)">
+  <div class="wrap give">
+    <div>
+      <h2>Ủng hộ dự án</h2>
+      <p>OpenRec miễn phí và sẽ luôn miễn phí. Nếu công cụ giúp ích cho bạn, bạn có thể ủng hộ việc phát triển bằng cách chuyển khoản: quét mã QR bằng bất kỳ ứng dụng ngân hàng nào tại Việt Nam (VietQR, Napas 247).</p>
+      <p>Chủ tài khoản: <strong>NGUYEN DUC TAN</strong></p>
+    </div>
+    <figure class="qr"><img src="assets/donate-qr.png" width="702" height="890" alt="Mã VietQR để chuyển khoản cho NGUYEN DUC TAN"><figcaption>Quét để ủng hộ</figcaption></figure>
+  </div>
+</section>
+</main>
+
+<footer class="band dark" style="padding-block:28px">
+  <div class="wrap">
+    <span>OpenRec · phần mềm miễn phí cho Windows</span>
+    <span><a href="https://github.com/nd-tan/openrec-releases/releases">Các phiên bản</a> · <a href="#documents">Tài liệu</a> · <a href="#donate">Ủng hộ</a></span>
+  </div>
+</footer>
+
+<script>
+{
+  const g = document.getElementById('gallery');
+  const step = dir => {
+    const f = g.querySelector('figure');
+    if (f) g.scrollBy({ left: dir * (f.getBoundingClientRect().width + 16), behavior: 'smooth' });
+  };
+  document.getElementById('prev').addEventListener('click', () => step(-1));
+  document.getElementById('next').addEventListener('click', () => step(1));
+  g.addEventListener('keydown', e => {
+    if (e.key === 'ArrowLeft') { e.preventDefault(); step(-1); }
+    if (e.key === 'ArrowRight') { e.preventDefault(); step(1); }
+  });
+}
+</script>
+</body>
+</html>

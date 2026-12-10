@@ -16,6 +16,42 @@ How to write it: add new changes under **[Unreleased]**. Running
 
 ## [Unreleased]
 
+## [0.5.0] - 2026-12-10 - Screenshots on every display, shapes and text, update check
+
+### Added
+- **Screenshot on every display.** The screenshot now freezes all displays at once: pick a
+  window on any screen, drag an area across two screens, or use the new **All screens**
+  button. **Full screen** takes the display the mouse is on.
+- **Shapes in screenshots:** rectangle, circle / ellipse and arrow. Hold Shift for a square,
+  a circle or an arrow snapped to 45°.
+- **Sizes and an eraser.** Four sizes for the pen and shapes, four for Highlight; the
+  **Eraser** removes any line or shape you wipe over. Undo (Ctrl+Z) also undoes erasing.
+- **Text in screenshots:** pick **T Text**, click where the text should start, type, then
+  Enter (Shift+Enter for a new line). Four text sizes; the eraser removes text too.
+- **Check for updates.** Once a day OpenRec asks GitHub for the latest release; when there is
+  a newer one, an **Update** button appears in the sidebar with the release notes, a download
+  link and "Skip this version". Settings → App: turn it off or **Check now**. Nothing is
+  installed automatically.
+- **"Show OpenRec window" hotkey** to bring the app back from the tray. Not set by default;
+  set it in Settings → Hotkeys.
+
+### Changed
+- The screenshot hotkey is now **Ctrl+Alt+S** (F12 is used by many apps). If you never
+  changed it, it is switched for you; a key you chose yourself is kept.
+- The cursor highlight size is now **20 px** by default (was 28 px), also switched for you if
+  you never changed it.
+- **Single window** recording: pick the window from a list (program and title) instead of a
+  drop-down.
+- The screenshot **Marker** is now called **Highlight**.
+- **One OpenRec at a time.** Starting OpenRec again brings the running window forward
+  instead of opening a second copy.
+- The main window can no longer be made larger than its content needs (at most
+  1240 × 1000) and has no maximize button.
+
+### Fixed
+- The screenshot toolbar no longer covers the mode bar at the top, for example when taking
+  the full screen or an area at the top of the screen.
+
 ## [0.4.0] - 2026-12-09 - Record several apps at once
 
 This release lets you **record only the apps you choose** instead of the whole screen, and
@@ -163,6 +199,7 @@ limit, no watermark, no account and no data sent anywhere.
 - F12 may already be taken by another program; the app reports it and lets you pick another
   key.
 
+[0.5.0]: https://github.com/nd-tan/openrec-releases/releases/tag/v0.5.0
 [0.4.0]: https://github.com/nd-tan/openrec-releases/releases/tag/v0.4.0
 [0.3.0]: https://github.com/nd-tan/openrec-releases/releases/tag/v0.3.0
 [0.2.0]: https://github.com/nd-tan/openrec-releases/releases/tag/v0.2.0

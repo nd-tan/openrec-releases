@@ -22,6 +22,7 @@ Phiên bản mới nhất ở đầu bảng. Bấm số phiên bản để xem g
 
 | Phiên bản | Ngày | Nội dung chính | Tải về |
 |---|---|---|---|
+| **[0.1.0](https://github.com/nd-tan/openrec-releases/releases/tag/v0.1.0)** (mới nhất) | 2026-12-09 | Bản đầu tiên | Chỉ có ghi chú |
 
 ### Ủng hộ dự án
 

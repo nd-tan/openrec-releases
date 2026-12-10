@@ -16,6 +16,23 @@ How to write it: add new changes under **[Unreleased]**. Running
 
 ## [Unreleased]
 
+## [0.5.1] - 2026-12-10 - OpenRec 0.5.1 - Edit marks after drawing, faster screenshot tool
+
+### Added
+- **Change a mark after drawing it.** Click a rectangle, circle, arrow or text to select it:
+  drag it to move it, drag the corner dots to resize a rectangle or circle, drag either end
+  of an arrow to change its direction and length, click a color or size to change it, press
+  Delete to remove it. A shape you just drew is selected right away. Double-click a text to
+  change what it says.
+
+### Changed
+- The screenshot tool opens faster and without the screen going dark first: the window only
+  appears once the frozen picture is drawn, and the dimming fades in quickly.
+
+### Fixed
+- Pressing Enter while typing a text no longer closes the screenshot tool; it only finishes
+  the text.
+
 ## [0.5.0] - 2026-12-10 - Screenshots on every display, shapes and text, update check
 
 ### Added
@@ -199,6 +216,7 @@ limit, no watermark, no account and no data sent anywhere.
 - F12 may already be taken by another program; the app reports it and lets you pick another
   key.
 
+[0.5.1]: https://github.com/nd-tan/openrec-releases/releases/tag/v0.5.1
 [0.5.0]: https://github.com/nd-tan/openrec-releases/releases/tag/v0.5.0
 [0.4.0]: https://github.com/nd-tan/openrec-releases/releases/tag/v0.4.0
 [0.3.0]: https://github.com/nd-tan/openrec-releases/releases/tag/v0.3.0

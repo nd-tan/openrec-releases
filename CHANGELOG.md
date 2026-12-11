@@ -16,6 +16,16 @@ How to write it: add new changes under **[Unreleased]**. Running
 
 ## [Unreleased]
 
+## [0.6.2] - 2026-12-11 - Compact screenshot toolbar
+
+### Changed
+- Screenshot toolbar is about half as wide. Pen and Highlight share one button, and so do
+  Rectangle, Circle and Arrow: the button uses the last one picked, hovering shows the others.
+  Size and color are one button each that opens the choices (with the text background row
+  when working with text). Copy and Save remain (Enter still copies and saves).
+- Screenshot shortcuts: P pen, H highlight, R rectangle, O circle, A arrow, T text, E eraser,
+  V move / resize.
+
 ## [0.6.1] - 2026-12-11 - Selected apps privacy fixes, faster screenshot tool
 
 ### Changed
@@ -260,6 +270,7 @@ limit, no watermark, no account and no data sent anywhere.
 - F12 may already be taken by another program; the app reports it and lets you pick another
   key.
 
+[0.6.2]: https://github.com/nd-tan/openrec-releases/releases/tag/v0.6.2
 [0.6.1]: https://github.com/nd-tan/openrec-releases/releases/tag/v0.6.1
 [0.6.0]: https://github.com/nd-tan/openrec-releases/releases/tag/v0.6.0
 [0.5.1]: https://github.com/nd-tan/openrec-releases/releases/tag/v0.5.1

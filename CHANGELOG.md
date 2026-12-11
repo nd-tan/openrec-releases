@@ -16,6 +16,24 @@ How to write it: add new changes under **[Unreleased]**. Running
 
 ## [Unreleased]
 
+## [0.6.1] - 2026-12-11 - Selected apps privacy fixes, faster screenshot tool
+
+### Changed
+- Screenshot tool opens about twice as fast (about 0.4 s instead of 0.7 to 0.9 s): its window
+  is kept ready in the background, and the screen picture is passed to it compressed.
+
+### Fixed
+- Selected apps mode: programs opened from a selected app are no longer recorded with it.
+  With File Explorer selected, everything started from it (a terminal, a browser, OpenRec
+  itself) used to show in the video.
+- Selected apps mode: minimizing or restoring a window that is not recorded no longer shows
+  its content in the video while Windows animates it to or from the taskbar.
+- Selected apps mode: with the time overlay off, the on-screen timer left a black box in the
+  video over the recorded app (it was counted as a window covering the app).
+- Recordings: the list no longer breaks up in a small window. Long names are cut with "…"
+  (full path on hover), the date sits on two lines, and the buttons become icons when space is
+  short.
+
 ## [0.6.0] - 2026-12-11 - Live app list, time in video, on-screen timer, Recordings tabs, start with Windows
 
 ### Added
@@ -242,6 +260,7 @@ limit, no watermark, no account and no data sent anywhere.
 - F12 may already be taken by another program; the app reports it and lets you pick another
   key.
 
+[0.6.1]: https://github.com/nd-tan/openrec-releases/releases/tag/v0.6.1
 [0.6.0]: https://github.com/nd-tan/openrec-releases/releases/tag/v0.6.0
 [0.5.1]: https://github.com/nd-tan/openrec-releases/releases/tag/v0.5.1
 [0.5.0]: https://github.com/nd-tan/openrec-releases/releases/tag/v0.5.0

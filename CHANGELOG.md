@@ -16,6 +16,32 @@ How to write it: add new changes under **[Unreleased]**. Running
 
 ## [Unreleased]
 
+## [0.6.0] - 2026-12-11 - Live app list, time in video, on-screen timer, Recordings tabs, start with Windows
+
+### Added
+- **Change the recorded apps while recording** (Selected apps mode): tick or untick apps on the
+  Dashboard and press **Apply**. The video continues in the same file; added apps appear and
+  removed apps disappear from that moment.
+- **Date, time and recording time in the video**: printed in every video, in the top-left
+  corner or where you put the on-screen timer. On by default; turn it off with Settings → Video → Time overlay.
+- **Timer on screen while recording**: the same see-through, rounded box as in the video, at
+  the top-left of the recorded area. Drag it to move it; the video's box moves with it (the spot is remembered).
+  The on-screen box itself is never captured (no black box in the video or in a shared
+  screen). Settings → Video → Timer on screen (on by default).
+- **Recordings: Videos and Images tabs**, with check boxes, select all and **Delete selected**
+  (asks first; files go to the Recycle Bin).
+- **Start with Windows** (Settings → App, off by default): OpenRec starts in the tray when you
+  sign in.
+- **Text background in screenshots**: when the Text tool or a text is selected, a **Bg** row
+  offers no background, white, black, yellow, red or blue behind the text.
+
+### Changed
+- Screenshot tool: the toolbar is grouped (tools · size · color · text background · undo ·
+  copy/save).
+- Screenshot tool: the dots of a selected shape show a resize cursor (corners) or a hand
+  (arrow ends) and grow under the mouse; they are easier to hit.
+- Recordings: a labelled **Select all** box next to **Delete selected**.
+
 ## [0.5.1] - 2026-12-10 - Edit marks after drawing, faster screenshot tool
 
 ### Added
@@ -216,6 +242,7 @@ limit, no watermark, no account and no data sent anywhere.
 - F12 may already be taken by another program; the app reports it and lets you pick another
   key.
 
+[0.6.0]: https://github.com/nd-tan/openrec-releases/releases/tag/v0.6.0
 [0.5.1]: https://github.com/nd-tan/openrec-releases/releases/tag/v0.5.1
 [0.5.0]: https://github.com/nd-tan/openrec-releases/releases/tag/v0.5.0
 [0.4.0]: https://github.com/nd-tan/openrec-releases/releases/tag/v0.4.0

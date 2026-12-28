@@ -16,6 +16,16 @@ How to write it: add new changes under **[Unreleased]**. Running
 
 ## [Unreleased]
 
+## [0.6.3] - 2026-12-28 - Screenshot area fix, much less memory in the tray
+
+### Fixed
+- Screenshot tool: the saved picture could show a different area than the frame you dragged when
+  the display scaling was not the one OpenRec started with (displays with different scaling, or
+  scaling changed while OpenRec was running).
+
+### Changed
+- Much less memory while OpenRec sits in the tray, and slightly less with its window open.
+
 ## [0.6.2] - 2026-12-11 - Compact screenshot toolbar
 
 ### Changed
@@ -270,6 +280,7 @@ limit, no watermark, no account and no data sent anywhere.
 - F12 may already be taken by another program; the app reports it and lets you pick another
   key.
 
+[0.6.3]: https://github.com/nd-tan/openrec-releases/releases/tag/v0.6.3
 [0.6.2]: https://github.com/nd-tan/openrec-releases/releases/tag/v0.6.2
 [0.6.1]: https://github.com/nd-tan/openrec-releases/releases/tag/v0.6.1
 [0.6.0]: https://github.com/nd-tan/openrec-releases/releases/tag/v0.6.0

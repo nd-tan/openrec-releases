@@ -22,7 +22,8 @@ Newest first. Click a version for its detailed notes.
 
 | Version | Date | Highlights | Download |
 |---|---|---|---|
-| **[0.6.2](https://github.com/nd-tan/openrec-releases/releases/tag/v0.6.2)** (latest) | 2026-12-11 | Compact screenshot toolbar | [Installer](https://github.com/nd-tan/openrec-releases/releases/download/v0.6.2/OpenRec_0.6.2_x64-setup.exe) |
+| **[0.6.3](https://github.com/nd-tan/openrec-releases/releases/tag/v0.6.3)** (latest) | 2026-12-28 | Screenshot area fix, much less memory in the tray | [Installer](https://github.com/nd-tan/openrec-releases/releases/download/v0.6.3/OpenRec_0.6.3_x64-setup.exe) |
+| [0.6.2](https://github.com/nd-tan/openrec-releases/releases/tag/v0.6.2) | 2026-12-11 | Compact screenshot toolbar | [Installer](https://github.com/nd-tan/openrec-releases/releases/download/v0.6.2/OpenRec_0.6.2_x64-setup.exe) |
 | [0.6.1](https://github.com/nd-tan/openrec-releases/releases/tag/v0.6.1) | 2026-12-11 | Selected apps privacy fixes, faster screenshot tool | [Installer](https://github.com/nd-tan/openrec-releases/releases/download/v0.6.1/OpenRec_0.6.1_x64-setup.exe) |
 | [0.6.0](https://github.com/nd-tan/openrec-releases/releases/tag/v0.6.0) | 2026-12-11 | Live app list, time in video, on-screen timer, Recordings tabs, start with Windows | [Installer](https://github.com/nd-tan/openrec-releases/releases/download/v0.6.0/OpenRec_0.6.0_x64-setup.exe) |
 | [0.5.1](https://github.com/nd-tan/openrec-releases/releases/tag/v0.5.1) | 2026-12-10 | Edit marks after drawing, faster screenshot tool | [Installer](https://github.com/nd-tan/openrec-releases/releases/download/v0.5.1/OpenRec_0.5.1_x64-setup.exe) |
